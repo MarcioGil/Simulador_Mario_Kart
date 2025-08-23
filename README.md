@@ -133,10 +133,16 @@ A ideia foi transformar a lógica de um jogo de corrida em código, aplicando co
 ---
 
 ## 📂 Estrutura do Projeto
-O projeto foi estruturado de forma modular, com arquivos separados para cada funcionalidade: 
-.
-├── src
+
+O projeto foi estruturado de forma modular, com arquivos separados para cada funcionalidade:
+
+Simulador_Mario_Kart/
+├── src/
 │ └── index.js # Arquivo principal com a lógica do jogo
-├── docs # Imagens e GIFs utilizados no README
+├── docs/ # Imagens e GIFs utilizados no README
+│ ├── mario.gif
+│ ├── peach.gif
+│ ├── yoshi.gif
+│ └── bowser.gif
 ├── package.json # Configurações do projeto Node.js
 └── README.md # Documentação do projeto
