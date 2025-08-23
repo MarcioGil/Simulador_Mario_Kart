@@ -1,0 +1,22 @@
+{
+  "name": "simulador_mario_kart",
+  "version": "1.0.0",
+  "description": "Simulador de corridas com o Node.js",
+  "main": "src/index.js",
+
+  "scripts": {
+    "start": "node src/index.js"
+  },
+
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MarcioGil/Simulador_Mario_Kart.git"
+  },
+  "keywords": [],
+  "author": "Marcio Gil",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MarcioGil/Simulador_Mario_Kart/issues"
+  },
+  "homepage": "https://github.com/MarcioGil/Simulador_Mario_Kart#readme"
+}
